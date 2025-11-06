@@ -1,0 +1,357 @@
+body {
+    background: #faecd5;
+    margin: 0%;
+    padding: 0%;
+}
+
+#header {
+    background-image: url(header.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: #fff8ec;
+    padding: 130px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 27px;
+    text-align: center;
+    text-shadow: 3px 3px 5px rgb(0, 0, 0);
+    font-weight: bold;
+    background-color: rgba(0,0,0,0.4);
+}
+
+nav {
+    background-color: #7a2c1f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 4px solid #d9b36c;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #f9f6f1;
+    margin: 0 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd26f;
+    transform: scale(1.05);
+}
+
+#home-section {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 60px;
+}
+
+.home-content {
+    background-color: #fdf7ef;
+    padding: 35px;
+    border-radius: 15px;
+    margin: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    border-left: 10px solid #7a2c1f;
+}
+
+.home-content p {
+    color: #3a2c1a;
+    font-size: 18px;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.home-box {
+    background-color: #7a2c1f;
+    color: #fff8ec;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+.home-box h2 {
+    font-size: 39px;
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    color: #fff8ec;
+}
+
+.home-values {
+    padding: 0;
+    margin-top: 20px;
+    font-size: 18px;
+    color: #3a2c1a;
+}
+
+.rekomendasi-menu {
+    margin-top: 30px;
+}
+
+.rekomendasi-menu-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.rekomendasi-menu-item {
+    background: white;
+    width: 260px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.rekomendasi-menu-item img {
+    width: 100%;
+}
+
+.rekomendasi-menu-item h3 {
+    color: #7a2c1f;
+    margin-top: 10px;
+}
+
+#about-section {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 60px;
+}
+
+.about-image {
+    text-align: center;
+}
+
+.about-image img {
+    width: 80%;
+    max-width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.about-content {
+    background-color: #fdf7ef;
+    padding: 35px;
+    border-radius: 15px;
+    margin: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    border-left: 10px solid #7a2c1f;
+}
+
+.about-content h2 {
+    font-family: 'Playfair Display', serif;
+    color: #7a2c1f;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    color: #3a2c1a;
+    font-size: 18px;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.highlight-box {
+    background-color: #7a2c1f;
+    color: #fff8ec;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+.highlight-box p {
+    font-size: 17px;
+    margin: 0;
+    font-style: italic;
+    color: #fff8ec;
+}
+
+.box {
+    background-color: #7a2c1f;
+    color: #fff8ec;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    text-align: center;
+    font-size: 21px;
+    outline: 2px solid #d9b36c;
+    outline-offset: 4px;
+}
+
+.city {
+    margin-bottom: 40px;
+    border: 2px solid #d9b36c;
+    padding: 20px;
+    border-radius: 15px;
+    background-color: #7a2c1f;
+    margin: 50px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.city h2 {
+    color: #fff8ec;
+    border-bottom: 2px dashed #d9b36c;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+    text-align: left;
+    font-family: 'Playfair Display', serif;
+}
+
+.card {
+    background: #fdf7ef;
+    padding: 18px;
+    margin: 15px 15px;
+    border-radius: 12px;
+    border: 1px solid #d9b36c;
+    outline: 2px solid transparent;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+}
+
+.card:hover {
+    background: #faecd5;
+    outline: 2px solid #b97a56;
+    transform: scale(1.03);
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #7a2c1f;
+    text-align: left;
+    font-family: 'Playfair Display', serif;
+}
+
+.maps-link {
+    display: inline-block;
+    margin-top: 8px;
+    text-decoration: none;
+    color: #7a2c1f;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.maps-link:hover {
+    color: #d9b36c;
+    text-decoration: underline;
+}
+
+.menu-table {
+    width: 85%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    text-align: center;
+    background-color: #7a2c1f;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(122, 44, 31, 0.3);
+}
+
+.menu-table th, .menu-table td {
+    padding: 15px;
+    border-bottom: 1px solid #d9b36c;
+}
+
+.menu-table th {
+    font-weight: bold;
+    font-size: 23px;
+    color: #fff8ec;
+    text-align: center;
+}
+
+.menu-table td {
+    color: #fff3e6;
+    font-size: 19px;
+}
+
+.menu-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.menu-item img {
+    width: 150px;
+    height: auto;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: 2px solid #d9b36c;
+}
+
+.menu-item p {
+    margin: 0;
+    font-weight: bold;
+    color: #fff8ec;
+    font-size: 20px;
+}
+
+tr:hover {
+    background-color: #9b3f31;
+    transform: scale(1.02);
+    transition: 0.3s ease;
+}
+
+footer {
+    background-color: #2e1e12;
+    color: #f3e5ab;
+    text-align: center;
+    padding: 10px 10px;
+    font-size: 18px;
+    margin-top: 25px;
+    border-top: 3px solid #b97a56;
+}
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.footer-social p {
+  margin: 0;
+  font-weight: bold;
+  color: #f3e5ab;
+  font-size: 18px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+}
+
+.social-icons a {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  background-color: #7a2c1f;
+  font-size: 18px;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  line-height: 35px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  background-color: #d9b36c;
+  color: #2e1e12;
+  transform: scale(1.1);
+}
